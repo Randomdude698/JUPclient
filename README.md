@@ -1,0 +1,2 @@
+# JUPclient
+CLient for eaglercraft
